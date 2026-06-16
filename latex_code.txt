@@ -105,7 +105,7 @@
 \resumeSubHeadingListStart
 
 \resumeSubheading
-{Vyomfix Labs Pvt. Ltd.}{April 2026 -- June 2026}
+{Vyomfix Labs Pvt. Ltd.}{Jan 2026 -- June 2026}
 {Software Development Engineer Intern}{Bengaluru, India}
 \resumeItemListStart
     \resumeItem{\textbf{Engineered} production-grade Go REST APIs processing \textbf{10,000+ daily requests}, utilizing \textbf{JWT-secured endpoints} and \textbf{Role-Based Access Control (RBAC)} to enable seamless frontend integration.}
