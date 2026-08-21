@@ -108,7 +108,7 @@
 {Vyomfix Labs Pvt. Ltd.}{Jan 2026 -- June 2026}
 {Software Development Engineer Intern}{Bengaluru, India}
 \resumeItemListStart
-    \resumeItem{\textbf{Engineered} production-grade Go REST APIs processing \textbf{10,000+ daily requests}, utilizing \textbf{JWT-secured endpoints} and \textbf{Role-Based Access Control (RBAC)} to enable seamless frontend integration.}
+    \resumeItem{\textbf{Engineered} production-grade Go REST APIs processing \textbf{10,000+ daily requests}, utilizing \textbf{JWT-secured endpoints} and \textbf{Role-Based Ac,cess Control (RBAC)} to enable seamless frontend integration.}
     \resumeItem{\textbf{Optimized} SQL queries and implemented \textbf{Row-Level Security (RLS)} to eliminate \textbf{N+1 bottlenecks}, reducing database latency by \textbf{35\%} and lowering cloud compute costs by \textbf{20\%}.}
     \resumeItem{\textbf{Integrated} Amazon Bedrock and constructed Python (\texttt{ai-stack}) \textbf{AI pipeline components}, automating extraction workflows for over \textbf{5,000 documents monthly}.}
     \resumeItem{\textbf{Architected} an \textbf{S3-based ingestion pipeline} managing \textbf{50+ GB} of daily data, enforcing \textbf{presigned uploads}, \textbf{AES encryption}, and strict \textbf{credential management} to mitigate unauthorized access.}
@@ -118,14 +118,6 @@
 %-----------PROJECTS-----------
 \section{Projects}
     \resumeSubHeadingListStart
-      
-      \resumeProjectHeading
-{\textbf{MetroInFlow} $|$ \href{https://github.com/ItsMePheniX/MetroInflow}{\underline{GitHub}} $|$ \textbf{React}, \textbf{Tailwind CSS}, \textbf{Supabase}, \textbf{Go}, \textbf{Docker}, \textbf{GCP}}{Sep 2025 -- Dec 2025}
-\resumeItemListStart
-    \resumeItem{\textbf{Spearheaded} the development of a centralized \textbf{Electronic Document Management System (EDMS)} for Kochi Metro (Smart India Hackathon), replacing manual processes and accelerating document workflow efficiency by \textbf{40\%}.}
-    \resumeItem{\textbf{Designed} a distributed \textbf{Go backend} leveraging \textbf{goroutines} for asynchronous database polling, effectively offloading heavy \textbf{Optical Character Recognition (OCR)} and LLM tasks to dedicated \textbf{Python/FastAPI microservices}.}
-    \resumeItem{\textbf{Deployed} containerized APIs and user interfaces across \textbf{GCP} and \textbf{Render}, establishing secure \textbf{Cloudflare Tunnels} to expose local machine learning models with near-zero downtime.}
-\resumeItemListEnd
 
 \resumeProjectHeading
 {\textbf{KDE Plugin for Wallpaper Engine} $|$ \href{https://github.com/ItsMePheniX/KDE-Plugin-for-Wallpaper-Engine}{\underline{GitHub}} $|$ \textbf{C++17}, \textbf{QML}, \textbf{CMake}, \textbf{Qt6}, \textbf{JSON}}{Sep 2025 -- Jan 2026}
@@ -133,6 +125,14 @@
     \resumeItem{\textbf{Authored} a custom \textbf{KDE Plasma 6} wallpaper extension to bridge compatibility gaps, enabling native, \textbf{60 FPS playback} of \textbf{Steam Wallpaper Engine} animated backgrounds on Linux environments.}
     \resumeItem{\textbf{Programmed} a highly efficient \textbf{C++ backend} utilizing a custom \textbf{QAbstractListModel} to auto-scan Steam Workshop directories, parsing \textbf{project.json} metadata to reliably index \textbf{MP4/WebM} assets.}
     \resumeItem{\textbf{Formulated} a responsive \textbf{QML configuration interface} and a robust \textbf{CMake build pipeline}, incorporating \textbf{Git versioning} and a \textbf{CTest suite} to streamline CI/CD-ready system installations.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{MetroInFlow} $|$ \href{https://github.com/ItsMePheniX/MetroInflow}{\underline{GitHub}} $|$ \textbf{React}, \textbf{Tailwind CSS}, \textbf{Supabase}, \textbf{Go}, \textbf{Docker}, \textbf{GCP}}{Sep 2025 -- Dec 2025}
+\resumeItemListStart
+    \resumeItem{\textbf{Spearheaded} the development of a centralized \textbf{Electronic Document Management System (EDMS)} for Kochi Metro (Smart India Hackathon), replacing manual processes and accelerating document workflow efficiency by \textbf{40\%}.}
+    \resumeItem{\textbf{Designed} a distributed \textbf{Go backend} leveraging \textbf{goroutines} for asynchronous database polling, effectively offloading heavy \textbf{Optical Character Recognition (OCR)} and LLM tasks to dedicated \textbf{Python/FastAPI microservices}.}
+    \resumeItem{\textbf{Deployed} containerized APIs and user interfaces across \textbf{GCP} and \textbf{Render}, establishing secure \textbf{Cloudflare Tunnels} to expose local machine learning models with near-zero downtime.}
 \resumeItemListEnd
 
     \resumeSubHeadingListEnd
