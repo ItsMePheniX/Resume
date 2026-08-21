@@ -142,8 +142,8 @@
 \begin{itemize}[leftmargin=0.15in, label={}]
 \small{\item{
     \textbf{Core Competencies}{: Data Structures \& Algorithms (DSA), Distributed Systems Architecture, TCP/IP \& DNS Configuration} \\
-    \textbf{Languages}{: C/C++, Go, Python, Java, SQL (PostgreSQL, Supabase), Bash} \\
-    \textbf{Developer Tools}{: Git, Docker, Postman, Redis, Jira, Nginx} \\
+    \textbf{Languages}{: C/C++, Go, Python, SQL (PostgreSQL, Supabase), Bash} \\
+    \textbf{Developer Tools}{: Git, GitHub, Docker, Bruno, Postman, Redis, Jira, Nginx} \\
     \textbf{Libraries}{: OpenCV, \texttt{database/sql}, \texttt{net/http}, Uvicorn} \\
     \textbf{Frameworks}{: Qt6, gRPC, FastAPI} \\
     \textbf{Operating Systems}{: Linux (Arch, Fedora), macOS, Windows}
