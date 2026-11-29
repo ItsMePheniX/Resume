@@ -1,182 +1,119 @@
-%-------------------------
-% Resume in Latex
-% Author : Jake Gutierrez
-% Based off of: https://github.com/sb2nov/resume
-% License : MIT
-%------------------------
-
-\documentclass[letterpaper,11pt]{article}
-
-\usepackage{latexsym}
-\usepackage[empty]{fullpage}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+% Welcome to Overleaf --- just edit your LaTeX on the left,
+% and we'll compile it for you on the right. If you open the
+% 'Share' menu, you can invite other users to edit at the same
+% time. See www.overleaf.com/learn for more info. Enjoy!
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%===============================================================================
+%  Vadher Aditya Teja — Software Engineer (SDE) Resume (one page)
+%  Layout follows the reference resume Aditya shared.
+%  Red [bracketed] text = placeholder still to fill. Search for \todo.
+%===============================================================================
+\documentclass[a4paper,10pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{XCharter}
+\usepackage[top=0.5in,bottom=0.5in,left=0.55in,right=0.55in]{geometry}
 \usepackage{titlesec}
-\usepackage{marvosym}
-\usepackage[usenames,dvipsnames]{color}
-\usepackage{verbatim}
 \usepackage{enumitem}
-\usepackage[hidelinks]{hyperref}
-\usepackage{fancyhdr}
-\usepackage[english]{babel}
 \usepackage{tabularx}
+\usepackage{array}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{hyperref}
+\usepackage{microtype}
+\DisableLigatures[f]{encoding = *, family = *} % keep words like 'Kafka' intact for ATS parsers
 \input{glyphtounicode}
-
-\pagestyle{fancy}
-\fancyhf{} % clear all header and footer fields
-\renewcommand{\headrulewidth}{0pt}
-\renewcommand{\footrulewidth}{0pt}
-
-% Adjust margins to fit on one page
-\addtolength{\oddsidemargin}{-0.5in}
-\addtolength{\evensidemargin}{-0.5in}
-\addtolength{\textwidth}{1in}
-\addtolength{\topmargin}{-0.7in} 
-\addtolength{\textheight}{1.4in} 
-\setlength{\footskip}{12pt} % Fixed the fancyhdr warning
-
-\urlstyle{same}
-
-\raggedbottom
-\raggedright
-\setlength{\tabcolsep}{0in}
-
-% Sections formatting
-\titleformat{\section}{
-  \vspace{-5pt}\scshape\raggedright\large 
-}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
-
-% Ensure that generate pdf is machine readable/ATS parsable
 \pdfgentounicode=1
 
-%-------------------------
-% Custom commands
-\newcommand{\resumeItem}[1]{
-  \item\small{
-    {#1 \vspace{-2pt}}
-  }
-}
+\definecolor{cobalt}{HTML}{0047AB}
+\hypersetup{colorlinks=true, urlcolor=cobalt, linkcolor=cobalt,
+  pdftitle={Vadher Aditya Teja - Software Engineer Resume}, pdfauthor={Vadher Aditya Teja},
+  pdfkeywords={Software Engineer, Backend, Go, Distributed Systems, Kafka, Redis, PostgreSQL, AWS, CI/CD}}
+\pagestyle{empty}
+\raggedright
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\titleformat{\section}{\color{cobalt}\large\scshape\bfseries}{}{0em}{}[{\color{cobalt}\titlerule[0.7pt]}]
+\titlespacing*{\section}{0pt}{7pt}{4pt}
+\setlist[itemize]{leftmargin=1.2em, label={\textbullet}, topsep=2pt, itemsep=1.5pt, parsep=0pt, partopsep=0pt}
 
-\newcommand{\resumeSubheading}[4]{
-  \vspace{-2pt}\item
-    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
-      \textbf{#1} & #2 \\
-      \textit{\small#3} & \textit{\small #4} \\
-    \end{tabular*}\vspace{-7pt}
-}
-
-\newcommand{\resumeSubSubheading}[2]{
-    \item
-    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-      \textit{\small#1} & \textit{\small #2} \\
-    \end{tabular*}\vspace{-7pt}
-}
-
-\newcommand{\resumeProjectHeading}[2]{
-    \item
-    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-      \small#1 & #2 \\
-    \end{tabular*}\vspace{-7pt}
-}
-
-\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
-
-\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
-
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
-\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}}
-\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-6pt}} 
-
-%-------------------------------------------
-%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
+% \entry{Organisation}{Location}{Role}{Dates}
+\newcommand{\entry}[4]{\textbf{#1}\hfill #2\par\textit{#3}\hfill\textit{#4}\par}
+% \project{Name}{Tech stack}{Link or date}
+\newcommand{\project}[3]{\textbf{#1} $|$ \textit{#2}\hfill #3\par}
+% Placeholder marker
+\newcommand{\todo}[1]{\textcolor{red}{[#1]}}
 
 \begin{document}
 
-%----------HEADING----------
-\begin{center}
-    \textbf{\Huge V Aditya Teja} \\ \vspace{1pt}
-    \small +91 9059559278 $|$ \href{mailto:aadityaa5000@gmail.com}{\underline{aadityaa5000@gmail.com}} $|$ 
-    \href{https://www.linkedin.com/in/vadityateja}{\underline{www.linkedin.com/in/vadityateja}} $|$
-    \href{https://github.com/ItsMePheniX}{\underline{https://github.com/ItsMePheniX}}
-\end{center}
+{\centering
+  {\huge\bfseries Vadher Aditya Teja}\par\vspace{3pt}
+  {\color{cobalt}Software Engineer $\cdot$ Backend \& Distributed Systems}\par\vspace{2pt}
+  +91-9059559278 $\;|\;$
+  \href{mailto:aadityaa5000@gmail.com}{aadityaa5000@gmail.com} $\;|\;$
+  \href{https://www.linkedin.com/in/vadityateja/}{linkedin.com/in/vadityateja} $\;|\;$
+  \href{https://github.com/ItsMePheniX}{github.com/ItsMePheniX}\par
+}
 
-%-----------EXPERIENCE-----------
-\section{Experience}
-\resumeSubHeadingListStart
+\section{Education}
+\entry{Vellore Institute of Technology (VIT)}{}{B.Tech, Computer Science \& Engineering, CGPA: 8.11/10}{2023 -- 2027}
 
-\resumeSubheading
-{Vyomfix Labs Pvt. Ltd.}{Jan 2026 -- June 2026}
-{Software Development Engineer Intern}{Bengaluru, India}
-\resumeItemListStart
-    \resumeItem{\textbf{Engineered} production-grade Go REST APIs processing \textbf{10,000+ daily requests}, utilizing \textbf{JWT-secured endpoints} and \textbf{Role-Based Ac,cess Control (RBAC)} to enable seamless frontend integration.}
-    \resumeItem{\textbf{Optimized} SQL queries and implemented \textbf{Row-Level Security (RLS)} to eliminate \textbf{N+1 bottlenecks}, reducing database latency by \textbf{35\%} and lowering cloud compute costs by \textbf{20\%}.}
-    \resumeItem{\textbf{Integrated} Amazon Bedrock and constructed Python (\texttt{ai-stack}) \textbf{AI pipeline components}, automating extraction workflows for over \textbf{5,000 documents monthly}.}
-    \resumeItem{\textbf{Architected} an \textbf{S3-based ingestion pipeline} managing \textbf{50+ GB} of daily data, enforcing \textbf{presigned uploads}, \textbf{AES encryption}, and strict \textbf{credential management} to mitigate unauthorized access.}
-\resumeItemListEnd
-
-\resumeSubHeadingListEnd
-%-----------PROJECTS-----------
-\section{Projects}
-    \resumeSubHeadingListStart
-
-\resumeProjectHeading
-{\textbf{KDE Plugin for Wallpaper Engine} $|$ \href{https://github.com/ItsMePheniX/KDE-Plugin-for-Wallpaper-Engine}{\underline{GitHub}} $|$ \textbf{C++17}, \textbf{QML}, \textbf{CMake}, \textbf{Qt6}, \textbf{JSON}}{Sep 2025 -- Jan 2026}
-\resumeItemListStart
-    \resumeItem{\textbf{Authored} a custom \textbf{KDE Plasma 6} wallpaper extension to bridge compatibility gaps, enabling native, \textbf{60 FPS playback} of \textbf{Steam Wallpaper Engine} animated backgrounds on Linux environments.}
-    \resumeItem{\textbf{Programmed} a highly efficient \textbf{C++ backend} utilizing a custom \textbf{QAbstractListModel} to auto-scan Steam Workshop directories, parsing \textbf{project.json} metadata to reliably index \textbf{MP4/WebM} assets.}
-    \resumeItem{\textbf{Formulated} a responsive \textbf{QML configuration interface} and a robust \textbf{CMake build pipeline}, incorporating \textbf{Git versioning} and a \textbf{CTest suite} to streamline CI/CD-ready system installations.}
-\resumeItemListEnd
-
-\resumeProjectHeading
-{\textbf{MetroInFlow} $|$ \href{https://github.com/ItsMePheniX/MetroInflow}{\underline{GitHub}} $|$ \textbf{React}, \textbf{Tailwind CSS}, \textbf{Supabase}, \textbf{Go}, \textbf{Docker}, \textbf{GCP}}{Sep 2025 -- Dec 2025}
-\resumeItemListStart
-    \resumeItem{\textbf{Spearheaded} the development of a centralized \textbf{Electronic Document Management System (EDMS)} for Kochi Metro (Smart India Hackathon), replacing manual processes and accelerating document workflow efficiency by \textbf{40\%}.}
-    \resumeItem{\textbf{Designed} a distributed \textbf{Go backend} leveraging \textbf{goroutines} for asynchronous database polling, effectively offloading heavy \textbf{Optical Character Recognition (OCR)} and LLM tasks to dedicated \textbf{Python/FastAPI microservices}.}
-    \resumeItem{\textbf{Deployed} containerized APIs and user interfaces across \textbf{GCP} and \textbf{Render}, establishing secure \textbf{Cloudflare Tunnels} to expose local machine learning models with near-zero downtime.}
-\resumeItemListEnd
-
-    \resumeSubHeadingListEnd
-
-%-----------TECHNICAL SKILLS-----------
-\section{Technical Skills}
-\begin{itemize}[leftmargin=0.15in, label={}]
-\small{\item{
-    \textbf{Core Competencies}{: Data Structures \& Algorithms (DSA), Distributed Systems Architecture, TCP/IP \& DNS Configuration} \\
-    \textbf{Languages}{: C/C++, Go, Python, SQL (PostgreSQL, Supabase), Bash} \\
-    \textbf{Developer Tools}{: Git, GitHub, Docker, Bruno, Postman, Redis, Jira, Nginx} \\
-    \textbf{Libraries}{: OpenCV, \texttt{database/sql}, \texttt{net/http}, Uvicorn} \\
-    \textbf{Frameworks}{: Qt6, gRPC, FastAPI} \\
-    \textbf{Operating Systems}{: Linux (Arch, Fedora), macOS, Windows}
-}}
+\section{Internship Experience}
+\entry{Starside Technologies Pvt. Ltd.}{Bengaluru, Hybrid}{Software Engineering Intern}{Jan 2026 -- Oct 2026}
+\begin{itemize}
+  \item Contributed to the beta of \textbf{Assemble-It}, an aerospace compliance platform replacing manual PDF design reviews,
+        later the company's \textbf{go-to-market product}; shipped \textbf{IAC 2026} feedback changes while the team presented.
+  \item Architected the \textbf{Go (Gin)} backend around a \textbf{directed acyclic graph (DAG) engine} that models hardware
+        components and their connections, attaching policies to each node to automate architectural compliance checks
+        across graphs of \textbf{hundreds of components}.
+  \item Optimized query execution to return results in \textbf{300--500 ms} while traversing \textbf{1,000+ components}
+        per query, eliminating N+1 query patterns with targeted database indexes.
+  \item Engineered a \textbf{Go proxy layer} routing \textbf{368 API endpoints} across \textbf{9 containerized services}, integrating \textbf{Kafka} for queueing,
+        \textbf{Redis} for caching, \textbf{Supabase (PostgreSQL)} for storage, and \textbf{Python microservices} for
+        supporting workloads.
+  \item Hardened authentication and API security: \textbf{TOTP-based MFA}, \textbf{refresh-token rotation} with silent 15-minute
+        renewal, \textbf{rate limiting}, CSRF/SSRF protection, security headers and an \textbf{audit-trail} middleware.
+  \item Designed the AWS deployment: Go backend on a lean \textbf{ECS Fargate} task (\textbf{0.25 vCPU, 512 MB}) and frontend on \textbf{AWS Amplify}, shipped through
+        \textbf{2-repository} \textbf{GitHub Actions CI/CD} (Docker build, ECR push, rollout and post-deploy health check).
 \end{itemize}
 
-%-----------EDUCATION & CERTIFICATIONS-----------
-\section{Education \& Certifications}
-\resumeSubHeadingListStart
+\section{Projects}
+\project{MetroInFlow}{Go, Python, FastAPI, PaddleOCR, llama.cpp, Supabase (PostgreSQL), React}{\href{https://github.com/Aanandvyas/MetroInflow}{GitHub} $|$ \textit{Sep 2025 -- Mar 2026}}
+\begin{itemize}
+  \item Owned the \textbf{Go (net/http) backend} of a team-built platform that ingests, classifies, OCRs, summarizes and routes metro-operations documents to departments, exposing \textbf{14 REST endpoints} for uploads, files, summaries, LLM calls and admin user management.
+  \item Ran \textbf{3 background goroutine workers} polling PostgreSQL every \textbf{3--10 s} for pending summaries, file notifications and quick-share messages, plus SMTP email alerts and a \textbf{Cloudflare Tunnel} deployment.
+  \item Built a \textbf{FastAPI OCR service} (PaddleOCR, PyMuPDF) and a pipeline that extracts the first 10 pages of large PDFs and summarizes them with a locally hosted \textbf{Llama 3.1 8B} (llama.cpp, Q4\_K\_M), reporting OCR confidence and per-stage latency.
+\end{itemize}
+\vspace{3pt}
+\project{devTrack (In Progress)}{Go, Gin, PostgreSQL, pgx, sqlc, JWT, Cedar}{\href{https://github.com/ItsMePheniX/devTrack}{GitHub} $|$ \textit{Nov 2026 -- Present}}
+\begin{itemize}
+  \item Modelled a \textbf{6-table} PostgreSQL schema (projects, members, tasks, comments, \textbf{task dependencies as a DAG}), with fractional positions so a Kanban move updates a single row, and type-safe data access generated by \textbf{sqlc} over pgx.
+  \item Implemented \textbf{JWT authentication} with bcrypt hashing and a \textbf{Cedar} policy engine (cedar-go) for least-privilege RBAC, designed so agents can propose changes but only humans can approve them.
+  \item Architecting a \textbf{human-in-the-loop agentic task tracker}: developers raise tickets on a \textbf{Kanban board} and assign them to an \textbf{LLM agent} that writes code changes, reviews code or maintains docs, returning control to the human when output is ready or input is needed.
+\end{itemize}
 
-\resumeSubheading
-{Vellore Institute of Technology}{Bhopal, India}
-{Bachelor of Technology in Computer Science and Engineering}{Sep 2023 -- May 2027}
+\section{Strong Subjects \& Technical Skills}
+\textbf{Strong Subjects:} Data Structures \& Algorithms (DSA), Distributed Systems Architecture, TCP/IP \& DNS Configuration\par
+\textbf{Languages:} Go, C/C++, Python, SQL (PostgreSQL, Supabase), Bash\par
+\textbf{Frameworks \& Libraries:} REST APIs, WebSockets, Gin, gRPC, FastAPI, net/http, database/sql, Uvicorn, OpenCV\par
+\textbf{Infrastructure \& Tools:} Kafka, Redis, Docker, Nginx, AWS (ECS, Amplify), GitHub Actions, Git, Postman, Linux\par
 
-\resumeProjectHeading
-{\textbf{Google IT Support Professional Certificate} $|$ \href{https://drive.google.com/drive/folders/1RQofL8EjSnjCzen-3l2IoN6wfLrucP9d?usp=sharing}{\underline{View Folder}}}{Issued Feb 2024}
-\resumeItemListStart
-    \resumeItem{Completed a five-course specialization covering \textbf{TCP/IP, DNS, operating systems, and security fundamentals}.}
-\resumeItemListEnd
+\section{Achievements}
+\project{Finalist, BharatGen Hackathon}{TarangAI, Indian Dance Learning Model (\href{https://github.com/Aanandvyas/TarangAI}{GitHub})}{\textit{May 2025}}
+\begin{itemize}
+  \item Co-developed a model that helps students learn multiple traditional Indian dance forms, reaching \textbf{79\% accuracy}.
+\end{itemize}
+\vspace{2pt}
+\project{Runner Up (Top 1\% of 200+ Teams), JHUxVIT Health Hackathon}{MargDarshak (\href{https://github.com/ItsMePheniX/Marg-Darshak}{GitHub})}{\textit{2024}}
+\begin{itemize}
+  \item Created an AI-powered navigation assistant using \textbf{YOLOv8n} and real-time \textbf{text-to-speech}.
+\end{itemize}
+\vspace{2pt}
+\project{National Finalist, JHUxVIT Health Hackathon}{HealthMenta.ai (\href{https://github.com/Aanandvyas/Health_Hackathon}{GitHub})}{\textit{2024}}
+\begin{itemize}
+  \item Delivered a diagnostic backend platform with \textbf{99.9\% uptime} on \textbf{Google Cloud Platform (GCP)}.
+\end{itemize}
 
-\resumeProjectHeading
-{\textbf{The Bits and Bytes of Computer Networking} $|$ \emph{Google (Coursera)} $|$ \href{https://drive.google.com/drive/folders/1RQofL8EjSnjCzen-3l2IoN6wfLrucP9d?usp=sharing}{\underline{View Folder}}}{Issued Nov 2025}
-\resumeItemListStart
-    \resumeItem{Mastered the \textbf{five-layer network model}, routing algorithms, and infrastructure troubleshooting techniques.}
-\resumeItemListEnd
-
-\resumeSubHeadingListEnd
-
-%-----------AWARDS & ACHIEVEMENTS-----------
-\section{Awards \& Achievements}
-\resumeItemListStart
-    \resumeItem{\textbf{Runner Up (Top 1\% of 200+ Teams):} Awarded at Health Hackathon 2024 for developing \textbf{MargDarshak} (\href{https://github.com/ItsMePheniX/Marg-Darshak}{\underline{GitHub}}), an AI-powered navigation assistant using \textbf{YOLOv8n} and real-time text-to-speech.}
-    \resumeItem{\textbf{National Finalist:} Selected at Health Hackathon 2024 for \textbf{HealthMenta.ai} (\href{https://github.com/Aanandvyas/Health_Hackathon}{\underline{GitHub}}), a diagnostic backend platform engineered for \textbf{99.9\% uptime} on \textbf{Google Cloud Platform (GCP)}.}
-\resumeItemListEnd
-%-------------------------------------------
-\end{document}  
+\end{document}
