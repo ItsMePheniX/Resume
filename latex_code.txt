@@ -7,11 +7,11 @@
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %===============================================================================
-%  Vadher Aditya Teja — Software Engineer (SDE) Resume (one page)
+%  Vadher Aditya Teja — AI Engineer Resume (one page)
 %  Layout follows the reference resume Aditya shared.
 %  Red [bracketed] text = placeholder still to fill. Search for \todo.
 %===============================================================================
-\documentclass[a4paper,10pt]{article}
+\documentclass[a4paper,11pt]{article}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{XCharter}
@@ -29,15 +29,15 @@
 
 \definecolor{cobalt}{HTML}{0047AB}
 \hypersetup{colorlinks=true, urlcolor=cobalt, linkcolor=cobalt,
-  pdftitle={Vadher Aditya Teja - Software Engineer Resume}, pdfauthor={Vadher Aditya Teja},
-  pdfkeywords={Software Engineer, Backend, Go, Distributed Systems, Kafka, Redis, PostgreSQL, AWS, CI/CD}}
+  pdftitle={Vadher Aditya Teja - AI Engineer Resume}, pdfauthor={Vadher Aditya Teja},
+  pdfkeywords={AI Engineer, LLM, llama.cpp, OCR, PaddleOCR, Computer Vision, YOLOv8, OpenCV, Python, FastAPI, Backend, Distributed Systems}}
 \pagestyle{empty}
 \raggedright
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
 \titleformat{\section}{\color{cobalt}\large\scshape\bfseries}{}{0em}{}[{\color{cobalt}\titlerule[0.7pt]}]
-\titlespacing*{\section}{0pt}{7pt}{4pt}
-\setlist[itemize]{leftmargin=1.2em, label={\textbullet}, topsep=2pt, itemsep=1.5pt, parsep=0pt, partopsep=0pt}
+\titlespacing*{\section}{0pt}{14pt}{6pt}
+\setlist[itemize]{leftmargin=1.2em, label={\textbullet}, topsep=2pt, itemsep=3.5pt, parsep=0pt, partopsep=0pt}
 
 % \entry{Organisation}{Location}{Role}{Dates}
 \newcommand{\entry}[4]{\textbf{#1}\hfill #2\par\textit{#3}\hfill\textit{#4}\par}
@@ -50,7 +50,7 @@
 
 {\centering
   {\huge\bfseries Vadher Aditya Teja}\par\vspace{3pt}
-  {\color{cobalt}Software Engineer $\cdot$ Backend \& Distributed Systems}\par\vspace{2pt}
+  {\color{cobalt}Software Engineer $\cdot$ AI Systems \& Backends}\par\vspace{2pt}
   +91-9059559278 $\;|\;$
   \href{mailto:aadityaa5000@gmail.com}{aadityaa5000@gmail.com} $\;|\;$
   \href{https://www.linkedin.com/in/vadityateja/}{linkedin.com/in/vadityateja} $\;|\;$
@@ -60,60 +60,52 @@
 \section{Education}
 \entry{Vellore Institute of Technology (VIT)}{}{B.Tech, Computer Science \& Engineering, CGPA: 8.11/10}{2023 -- 2027}
 
+\section{Strong Subjects \& Technical Skills}
+\textbf{Strong Subjects:} Data Structures \& Algorithms, System Design, Distributed Systems, Networks (TCP/IP, DNS)\par
+\textbf{Languages:} Python, Go, C/C++, SQL, Bash\par
+\textbf{AI / ML:} llama.cpp (Llama 3.1), PaddleOCR, PyMuPDF, OpenCV, YOLOv8n\par
+\textbf{Backend:} FastAPI, Gin, gRPC, REST APIs, WebSockets, Microservices\par
+\textbf{Infra \& Tools:} Kafka, Redis, PostgreSQL, Docker, Nginx, AWS (ECS, Amplify), GitHub Actions, Linux\par
+
 \section{Internship Experience}
 \entry{Starside Technologies Pvt. Ltd.}{Bengaluru, Hybrid}{Software Engineering Intern}{Jan 2026 -- Oct 2026}
+{\small\textit{\textbf{Assemble-It}: aerospace compliance platform; beta became the company's go-to-market product, shown at IAC 2026.}}\par
 \begin{itemize}
-  \item Contributed to the beta of \textbf{Assemble-It}, an aerospace compliance platform replacing manual PDF design reviews,
-        later the company's \textbf{go-to-market product}; shipped \textbf{IAC 2026} feedback changes while the team presented.
-  \item Architected the \textbf{Go (Gin)} backend around a \textbf{directed acyclic graph (DAG) engine} that models hardware
-        components and their connections, attaching policies to each node to automate architectural compliance checks
-        across graphs of \textbf{hundreds of components}.
-  \item Optimized query execution to return results in \textbf{300--500 ms} while traversing \textbf{1,000+ components}
-        per query, eliminating N+1 query patterns with targeted database indexes.
-  \item Engineered a \textbf{Go proxy layer} routing \textbf{368 API endpoints} across \textbf{9 containerized services}, integrating \textbf{Kafka} for queueing,
-        \textbf{Redis} for caching, \textbf{Supabase (PostgreSQL)} for storage, and \textbf{Python microservices} for
-        supporting workloads.
-  \item Hardened authentication and API security: \textbf{TOTP-based MFA}, \textbf{refresh-token rotation} with silent 15-minute
-        renewal, \textbf{rate limiting}, CSRF/SSRF protection, security headers and an \textbf{audit-trail} middleware.
-  \item Designed the AWS deployment: Go backend on a lean \textbf{ECS Fargate} task (\textbf{0.25 vCPU, 512 MB}) and frontend on \textbf{AWS Amplify}, shipped through
-        \textbf{2-repository} \textbf{GitHub Actions CI/CD} (Docker build, ECR push, rollout and post-deploy health check).
+  \item To replace manual compliance reviews, architected a Go (Gin) DAG policy engine that automatically checks graphs of hundreds of components.
+  \item Built a Go proxy fronting \textbf{368 API endpoints} across 9 services (Kafka, Redis, Python microservices).
+  \item Eliminated N+1 queries via indexes, serving graph traversals over 1,000+ components in \textbf{300--500~ms}.
+  \item Closed privilege-escalation, CSRF, SSRF and oversized-payload gaps in the beta by adding TOTP MFA, refresh-token rotation, rate limiting and audit trails.
+  \item Designed the AWS deployment so every push across 2 repos is built, shipped to ECS Fargate (\textbf{\mbox{0.25 vCPU / 512 MB}}) or Amplify, and health-checked.
 \end{itemize}
 
 \section{Projects}
-\project{MetroInFlow}{Go, Python, FastAPI, PaddleOCR, llama.cpp, Supabase (PostgreSQL), React}{\href{https://github.com/Aanandvyas/MetroInflow}{GitHub} $|$ \textit{Sep 2025 -- Mar 2026}}
+\project{MetroInFlow}{Go, FastAPI, PaddleOCR, llama.cpp, PostgreSQL}{\href{https://github.com/Aanandvyas/MetroInflow}{GitHub} $|$ \textit{Sep 2025 -- Mar 2026}}
 \begin{itemize}
-  \item Owned the \textbf{Go (net/http) backend} of a team-built platform that ingests, classifies, OCRs, summarizes and routes metro-operations documents to departments, exposing \textbf{14 REST endpoints} for uploads, files, summaries, LLM calls and admin user management.
-  \item Ran \textbf{3 background goroutine workers} polling PostgreSQL every \textbf{3--10 s} for pending summaries, file notifications and quick-share messages, plus SMTP email alerts and a \textbf{Cloudflare Tunnel} deployment.
-  \item Built a \textbf{FastAPI OCR service} (PaddleOCR, PyMuPDF) and a pipeline that extracts the first 10 pages of large PDFs and summarizes them with a locally hosted \textbf{Llama 3.1 8B} (llama.cpp, Q4\_K\_M), reporting OCR confidence and per-stage latency.
+  \item Built an OCR + local Llama 3.1 8B pipeline that summarizes \textbf{40 MB} scanned PDFs within 16 GB of RAM.
+  \item Moved slow OCR and summary jobs off the request path with \textbf{3 goroutine workers} polling PostgreSQL every 3--10~s; deployed via Cloudflare Tunnel.
+  \item Owned the Go backend, exposing \textbf{14 REST endpoints} for uploads, OCR, summaries, LLM calls and admin.
 \end{itemize}
-\vspace{3pt}
-\project{devTrack (In Progress)}{Go, Gin, PostgreSQL, pgx, sqlc, JWT, Cedar}{\href{https://github.com/ItsMePheniX/devTrack}{GitHub} $|$ \textit{Nov 2026 -- Present}}
+\vspace{7pt}
+\project{devTrack (In Progress)}{Go, Gin, PostgreSQL, sqlc, Cedar}{\href{https://github.com/ItsMePheniX/devTrack}{GitHub} $|$ \textit{Nov 2026 -- Present}}
 \begin{itemize}
-  \item Modelled a \textbf{6-table} PostgreSQL schema (projects, members, tasks, comments, \textbf{task dependencies as a DAG}), with fractional positions so a Kanban move updates a single row, and type-safe data access generated by \textbf{sqlc} over pgx.
-  \item Implemented \textbf{JWT authentication} with bcrypt hashing and a \textbf{Cedar} policy engine (cedar-go) for least-privilege RBAC, designed so agents can propose changes but only humans can approve them.
-  \item Architecting a \textbf{human-in-the-loop agentic task tracker}: developers raise tickets on a \textbf{Kanban board} and assign them to an \textbf{LLM agent} that writes code changes, reviews code or maintains docs, returning control to the human when output is ready or input is needed.
+  \item To free developers from routine tickets, designing a human-in-the-loop tracker where an LLM agent codes, reviews or documents Kanban tickets and hands back for approval.
+  \item Built a \textbf{6-table} PostgreSQL schema with task dependencies as a DAG and type-safe sqlc/pgx queries, plus JWT auth and a Cedar RBAC engine for upcoming human/agent roles.
 \end{itemize}
-
-\section{Strong Subjects \& Technical Skills}
-\textbf{Strong Subjects:} Data Structures \& Algorithms (DSA), Distributed Systems Architecture, TCP/IP \& DNS Configuration\par
-\textbf{Languages:} Go, C/C++, Python, SQL (PostgreSQL, Supabase), Bash\par
-\textbf{Frameworks \& Libraries:} REST APIs, WebSockets, Gin, gRPC, FastAPI, net/http, database/sql, Uvicorn, OpenCV\par
-\textbf{Infrastructure \& Tools:} Kafka, Redis, Docker, Nginx, AWS (ECS, Amplify), GitHub Actions, Git, Postman, Linux\par
 
 \section{Achievements}
-\project{Finalist, BharatGen Hackathon}{TarangAI, Indian Dance Learning Model (\href{https://github.com/Aanandvyas/TarangAI}{GitHub})}{\textit{May 2025}}
+\project{Finalist, BharatGen Hackathon}{TarangAI (\href{https://github.com/Aanandvyas/TarangAI}{GitHub})}{\textit{May 2025}}
 \begin{itemize}
-  \item Co-developed a model that helps students learn multiple traditional Indian dance forms, reaching \textbf{79\% accuracy}.
+  \item Co-developed an Indian dance learning model reaching \textbf{79\% accuracy}.
 \end{itemize}
-\vspace{2pt}
+\vspace{6pt}
 \project{Runner Up (Top 1\% of 200+ Teams), JHUxVIT Health Hackathon}{MargDarshak (\href{https://github.com/ItsMePheniX/Marg-Darshak}{GitHub})}{\textit{2024}}
 \begin{itemize}
-  \item Created an AI-powered navigation assistant using \textbf{YOLOv8n} and real-time \textbf{text-to-speech}.
+  \item Created an AI navigation assistant with YOLOv8n detection and real-time text-to-speech.
 \end{itemize}
-\vspace{2pt}
+\vspace{6pt}
 \project{National Finalist, JHUxVIT Health Hackathon}{HealthMenta.ai (\href{https://github.com/Aanandvyas/Health_Hackathon}{GitHub})}{\textit{2024}}
 \begin{itemize}
-  \item Delivered a diagnostic backend platform with \textbf{99.9\% uptime} on \textbf{Google Cloud Platform (GCP)}.
+  \item Delivered a diagnostic backend on GCP with \textbf{99.9\% uptime}.
 \end{itemize}
 
 \end{document}
